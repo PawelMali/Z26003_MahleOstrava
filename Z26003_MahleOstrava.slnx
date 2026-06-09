@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Z26003_MahleOstrava.Core/Z26003_MahleOstrava.Core.csproj" />
+  <Project Path="Z26003_MahleOstrava.Infrastructure/Z26003_MahleOstrava.Infrastructure.csproj" />
+  <Project Path="Z26003_MahleOstrava.UI/Z26003_MahleOstrava.UI.csproj" />
+</Solution>
